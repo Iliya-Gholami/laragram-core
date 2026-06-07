@@ -320,4 +320,284 @@ trait HandlerTrait
     {
         return $this->addListen('MESSAGE', 'join_member', $action);
     }
+
+    public function onAlbume(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'albume', $action);
+    }
+
+    public function onEditedMessageText(Closure|array|string $action)
+    {
+        return $this->addListen(['EDITED_MESSAGE', 'TEXT'], 'text', $action);
+    }
+
+    public function onChannelPostText(Closure|array|string $action)
+    {
+        return $this->addListen(['CHANNEL_POST', 'TEXT'], 'text', $action);
+    }
+
+    public function onEditedChannelPostText(Closure|array|string $action)
+    {
+        return $this->addListen(['EDITED_CHANNEL_POST', 'TEXT'], 'text', $action);
+    }
+
+    public function onInlineQueryQuery(Closure|array|string $action)
+    {
+        return $this->addListen(['UPDATE', 'INLINE_QUERY'], 'query', $action);
+    }
+
+    public function onChosenInlineResultQuery(Closure|array|string $action)
+    {
+        return $this->addListen(['UPDATE', 'CHOSEN_INLINE_RESULT'], 'query', $action);
+    }
+
+    public function onBusinessMessage(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'business_message', $action);
+    }
+
+    public function onBusinessMessageText(Closure|array|string $action)
+    {
+        return $this->addListen(['BUSINESS_MESSAGE', 'TEXT'], 'text', $action);
+    }
+
+    public function onEditedBusinessMessage(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'edited_business_message', $action);
+    }
+
+    public function onEditedBusinessMessageText(Closure|array|string $action)
+    {
+        return $this->addListen(['EDITED_BUSINESS_MESSAGE', 'TEXT'], 'text', $action);
+    }
+
+    public function onGuestMessage(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'guest_message', $action);
+    }
+
+    public function onGuestMessageQuery(Closure|array|string $action)
+    {
+        return $this->addListen(['GUEST_MESSAGE', 'TEXT'], 'query', $action);
+    }
+
+    public function onMessageReaction(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'message_reaction', $action);
+    }
+
+    public function onMessageReactionEmojie(Closure|array|string $action)
+    {
+        return $this->addListen(['MESSAGE_REACTION', 'ENTITIES'], 'emoji', $action);
+    }
+
+    public function onMessageReactionCount(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'message_reaction_count', $action);
+    }
+
+    public function onPurchasedPaidMedia(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'purchased_paid_media', $action);
+    }
+
+    public function onChatBoost(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'chat_boost', $action);
+    }
+
+    public function onRemovedChatBoost(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'removed_chat_boost', $action);
+    }
+
+    public function onMnagedBot(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'mnaged_bot', $action);
+    }
+
+    public function onDirectMessaage(Closure|array|string $action)
+    {
+        return $this->addListen('UPDATE', 'direct_message', $action);
+    }
+
+    public function onDirectMessaageText(Closure|array|string $action)
+    {
+        return $this->addListen(['DIRECT_MESSAGE', 'TEXT'], 'text', $action);
+    }
+
+    public function onLivePhoto(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'live_photo', $action);
+    }
+
+    public function onPaidMedia(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'paid_media', $action);
+    }
+
+    public function onStory(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'story', $action);
+    }
+
+    public function onCheckList(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'checklist', $action);
+    }
+
+    public function onContact(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'contact', $action);
+    }
+
+    public function onChatOwnerLedt(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'chat_owner_ledt', $action);
+    }
+
+    public function onChatOwnerChanged(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'chat_owner_changed', $action);
+    }
+
+    public function onChannelChatCreated(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'channel_chat_created', $action);
+    }
+
+    public function onRefundedPayment(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'refunded_payment', $action);
+    }
+
+    public function onUserShared(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'user_shared', $action);
+    }
+
+    public function onChatShared(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'chat_shared', $action);
+    }
+
+    public function onGift(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'gift', $action);
+    }
+
+    public function onUniqueGift(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'unique_gift', $action);
+    }
+
+    public function onGiftUpgradeSent(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'gift_upgrade_sent', $action);
+    }
+
+    public function onWriteAccessAllowed(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'write_access_allowed', $action);
+    }
+
+    public function onBoostAdded(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'boost_added', $action);
+    }
+
+    public function onChatBackgroundSet(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'chat_background_set', $action);
+    }
+
+    public function onChecklistTaskDone(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'checklist_task_done', $action);
+    }
+
+    public function onChecklistTastAdded(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'checklist_tast_added', $action);
+    }
+
+    public function onDirectMessagePriceChanged(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'direct_message_price_changed', $action);
+    }
+
+    public function onGeneralForumTopicHidden(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'general_forum_topic_hidden', $action);
+    }
+
+    public function onGeneralForumTopicUnhidden(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'general_forum_topic_unhidden', $action);
+    }
+
+    public function onGiveawayCreated(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'giveaway_created', $action);
+    }
+
+    public function onGiveavay(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'giveavay', $action);
+    }
+
+    public function onGiveavayWinners(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'giveavay_winners', $action);
+    }
+
+    public function onGiveavayCompleted(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'giveavay_completed', $action);
+    }
+
+    public function onManagedBotCreated(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'managed_bot_created', $action);
+    }
+
+    public function onPaidMessagePrice_Changed(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'paid_message_price_changed', $action);
+    }
+
+    public function onPollOptionAdded(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'poll_option_added', $action);
+    }
+
+    public function onPollOptionDeleted(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'poll_option_deleted', $action);
+    }
+
+    public function onSuggestedPostApproved(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'suggested_post_approved', $action);
+    }
+
+    public function onSuggestedPostApprovalFailed(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'suggested_post_approval_failed', $action);
+    }
+
+    public function onSuggestedPostDeclined(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'suggested_post_declined', $action);
+    }
+
+    public function onSuggestedPostPaid(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'suggested_post_paid', $action);
+    }
+
+    public function onSuggestedPostRefunded(Closure|array|string $action)
+    {
+        return $this->addListen('MESSAGE', 'suggested_post_refunded', $action);
+    }
 }
